@@ -1,0 +1,233 @@
+/* ===== Warna (variabel supaya mudah diganti) ===== */
+:root {
+    --latar: #050706;
+    --panel-gelap: #0b0b0c;
+    --mint: #a9d8d0;
+    --mint-tua: #8fc7be;
+    --tinta: #0a0a0a;
+    --teks-terang: #ececec;
+    --teks-redup: #8e9a97;
+    --emas: #8a5a14;        /* di atas mint */
+    --emas-terang: #d9a441; /* di atas gelap */
+    --input-gelap: #0e1320;
+    --garis-gelap: #20242c;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    background-color: var(--latar);
+    color: var(--teks-terang);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 24px 0;
+}
+
+/* ===== Kartu utama ===== */
+.kartu-utama {
+    max-width: 920px;
+    margin: 0 auto;
+    background-color: var(--panel-gelap);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px rgba(169, 216, 208, 0.08), 0 0 90px rgba(120, 200, 188, 0.16);
+}
+
+/* ===== Panel kiri ===== */
+.panel-kiri {
+    background-color: var(--mint);
+    color: var(--tinta);
+    padding: 40px 32px;
+}
+
+.nama-brand {
+    color: var(--emas);
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 36px;
+}
+
+.judul-panel {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.teks-panel {
+    color: rgba(10, 10, 10, 0.75);
+    margin-bottom: 32px;
+}
+
+.daftar-fasilitas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.daftar-fasilitas li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid rgba(10, 10, 10, 0.14);
+    font-size: 14px;
+}
+
+.daftar-fasilitas i {
+    color: var(--emas);
+}
+
+/* ===== Panel kanan ===== */
+.panel-kanan {
+    padding: 40px 36px;
+}
+
+.judul-bagian {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--mint);
+}
+
+.sub {
+    color: var(--teks-redup);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+/* ===== Form ===== */
+.form-label {
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--teks-terang);
+}
+
+.form-control,
+.form-select {
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--garis-gelap);
+    background-color: var(--input-gelap);
+    color: var(--teks-terang);
+    font-size: 14px;
+}
+
+.form-control::placeholder {
+    color: #5d6672;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--mint);
+    background-color: var(--input-gelap);
+    color: var(--teks-terang);
+    box-shadow: 0 0 0 4px rgba(169, 216, 208, 0.16);
+}
+
+/* ===== Tombol ===== */
+.btn-villa {
+    background-color: var(--mint);
+    color: var(--tinta);
+    padding: 13px;
+    border-radius: 10px;
+    font-weight: 700;
+    border: 0;
+    margin-top: 8px;
+}
+
+.btn-villa:hover,
+.btn-villa:focus-visible {
+    background-color: var(--mint-tua);
+    color: var(--tinta);
+}
+
+.btn-outline-villa {
+    border: 1px solid var(--mint);
+    color: var(--mint);
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.btn-outline-villa:hover,
+.btn-outline-villa:focus-visible {
+    background-color: var(--mint);
+    color: var(--tinta);
+}
+
+/* ===== Invoice ===== */
+.badge-invoice {
+    background-color: rgba(48, 170, 100, 0.16);
+    color: #4fd68a;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.ringkasan {
+    background-color: #17110a;
+    border: 1px solid #3a2a10;
+    border-left: 4px solid var(--emas-terang);
+    padding: 16px;
+    border-radius: 10px;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.ringkasan strong {
+    color: #fff;
+}
+
+.table-invoice {
+    --bs-table-bg: transparent;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.table-invoice td {
+    padding: 12px 0;
+    border-color: var(--garis-gelap);
+    color: var(--teks-redup);
+}
+
+.table-invoice td:last-child {
+    color: var(--teks-terang);
+    font-weight: 500;
+}
+
+.kotak-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--mint);
+    color: var(--tinta);
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.kotak-total strong {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--emas);
+}
+
+/* ===== Tampilan HP ===== */
+@media (max-width: 991px) {
+    .panel-kiri,
+    .panel-kanan {
+        padding: 28px 22px;
+    }
+
+    .nama-brand {
+        margin-bottom: 16px;
+    }
+
+    .judul-panel {
+        font-size: 24px;
+    }
+}
